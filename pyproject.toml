@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kicad-gemma-lmstudio-companion"
+version = "0.1.0"
+description = "CLI companion app that uses LM Studio plus a KiCad-focused model to generate schematic plans and KiCad schematics."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "CanadaDiver" }
+]
+dependencies = [
+    "pydantic>=2.8,<3",
+    "requests>=2.32,<3",
+]
+
+[project.optional-dependencies]
+kicad = [
+    "kicad-sch-api>=0.1.7",
+]
+dev = [
+    "pytest>=8.0,<9",
+]
+
+[project.scripts]
+kicad-lmstudio = "kicad_lmstudio_companion.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

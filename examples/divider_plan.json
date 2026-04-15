@@ -1,0 +1,64 @@
+{
+  "title": "Voltage Divider Circuit",
+  "summary": "A simple voltage divider using two 10k resistors to create a stable output voltage.",
+  "components": [
+    {
+      "lib_id": "R",
+      "reference": "R1",
+      "value": "10K",
+      "footprint": "0603",
+      "position": {
+        "x": 50.0,
+        "y": 20.0
+      }
+    },
+    {
+      "lib_id": "R",
+      "reference": "R2",
+      "value": "10K",
+      "footprint": "0603",
+      "position": {
+        "x": 150.0,
+        "y": 20.0
+      }
+    }
+  ],
+  "nets": [
+    {
+      "name": "VIN",
+      "pins": [
+        {
+          "reference": "R1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VOUT",
+      "pins": [
+        {
+          "reference": "R1",
+          "pin": "2"
+        },
+        {
+          "reference": "R2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        {
+          "reference": "R2",
+          "pin": "2"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The VIN net is connected to the input side of R1.",
+    "The VOUT net is created by taking the midpoint between the output pin of R1 and the input pin of R2.",
+    "The GND net is connected to the ground reference, which is the output pin of R2."
+  ]
+}

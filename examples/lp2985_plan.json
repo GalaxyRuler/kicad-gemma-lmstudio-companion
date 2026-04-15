@@ -1,0 +1,83 @@
+{
+  "title": "3.3V LP2985 Regulator Circuit",
+  "summary": "A 3.3V regulator circuit using the LP2985 component.",
+  "components": [
+    {
+      "lib_id": "Regulator_Linear:LP2985-3.3",
+      "reference": "U1",
+      "value": "3.3V",
+      "footprint": "LP2985-3.3",
+      "position": {
+        "x": 10.0,
+        "y": 10.0
+      }
+    },
+    {
+      "lib_id": "Capacitor:C",
+      "reference": "C1",
+      "value": "10uF",
+      "footprint": "C1",
+      "position": {
+        "x": 5.0,
+        "y": 20.0
+      }
+    },
+    {
+      "lib_id": "Capacitor:C",
+      "reference": "C2",
+      "value": "10uF",
+      "footprint": "C2",
+      "position": {
+        "x": 15.0,
+        "y": 20.0
+      }
+    }
+  ],
+  "nets": [
+    {
+      "name": "VIN",
+      "pins": [
+        {
+          "reference": "U1",
+          "pin": "1"
+        },
+        {
+          "reference": "C1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "VOUT",
+      "pins": [
+        {
+          "reference": "U1",
+          "pin": "2"
+        },
+        {
+          "reference": "C2",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        {
+          "reference": "U1",
+          "pin": "3"
+        },
+        {
+          "reference": "C1",
+          "pin": "2"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The LP2985-3.3 component is used as the regulator (U1).",
+    "VIN net connects to pin 1 of U1 and pin 1 of C1.",
+    "VOUT net connects to pin 2 of U1 and pin 1 of C2.",
+    "GND net connects to pin 3 of U1 and pin 2 of C1."
+  ]
+}
