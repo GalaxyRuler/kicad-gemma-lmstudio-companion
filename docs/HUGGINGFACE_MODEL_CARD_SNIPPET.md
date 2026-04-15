@@ -2,7 +2,7 @@
 
 For reliable schematic generation in LM Studio, use the companion app:
 
-[kicad-gemma-lmstudio-companion](https://github.com/YOUR_ORG/kicad-gemma-lmstudio-companion)
+[kicad-gemma-lmstudio-companion](https://github.com/GalaxyRuler/kicad-gemma-lmstudio-companion)
 
 This model works well as a local KiCad assistant in LM Studio, but direct raw `.kicad_sch` generation from chat output is not guaranteed to be valid for every request.
 

@@ -120,14 +120,13 @@ Each net includes:
 Add a section like this:
 
 > For reliable schematic generation in LM Studio, use the companion app:
-> [kicad-gemma-lmstudio-companion](https://github.com/YOUR_ORG/kicad-gemma-lmstudio-companion)
+> [kicad-gemma-lmstudio-companion](https://github.com/GalaxyRuler/kicad-gemma-lmstudio-companion)
 >
 > The app connects to LM Studio's local API, requests a structured circuit plan from the model, and converts that plan into a real KiCad schematic file.
 
 ## First release checklist
 
 - Confirm LM Studio can load the public GGUF from Hugging Face
-- Replace `YOUR_ORG` with the final GitHub repo URL
 - Test `plan` and `generate` from a fresh virtual environment
 - Add one screenshot or terminal demo to the GitHub README
 - Tag `v0.1.0` after the README and sample outputs are final

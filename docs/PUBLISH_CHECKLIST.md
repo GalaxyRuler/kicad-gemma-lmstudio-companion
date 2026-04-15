@@ -4,7 +4,6 @@
 
 - Choose final repository name
 - Push the companion app scaffold
-- Replace `YOUR_ORG` placeholders in docs
 - Add screenshots or terminal demo output
 - Add sample generated files in `generated/` or `examples/`
 - Create `v0.1.0` release tag
